@@ -1,0 +1,14 @@
+D:\BU Folder\Computer Tasks\Software Construction LAB\temp sc 10-12\lab 11\CoffeeShop\Client\bin\Debug\net9.0-windows\Client.exe
+D:\BU Folder\Computer Tasks\Software Construction LAB\temp sc 10-12\lab 11\CoffeeShop\Client\bin\Debug\net9.0-windows\Client.deps.json
+D:\BU Folder\Computer Tasks\Software Construction LAB\temp sc 10-12\lab 11\CoffeeShop\Client\bin\Debug\net9.0-windows\Client.runtimeconfig.json
+D:\BU Folder\Computer Tasks\Software Construction LAB\temp sc 10-12\lab 11\CoffeeShop\Client\bin\Debug\net9.0-windows\Client.dll
+D:\BU Folder\Computer Tasks\Software Construction LAB\temp sc 10-12\lab 11\CoffeeShop\Client\bin\Debug\net9.0-windows\Client.pdb
+D:\BU Folder\Computer Tasks\Software Construction LAB\temp sc 10-12\lab 11\CoffeeShop\Client\obj\Debug\net9.0-windows\Client.GeneratedMSBuildEditorConfig.editorconfig
+D:\BU Folder\Computer Tasks\Software Construction LAB\temp sc 10-12\lab 11\CoffeeShop\Client\obj\Debug\net9.0-windows\Client.AssemblyInfoInputs.cache
+D:\BU Folder\Computer Tasks\Software Construction LAB\temp sc 10-12\lab 11\CoffeeShop\Client\obj\Debug\net9.0-windows\Client.AssemblyInfo.cs
+D:\BU Folder\Computer Tasks\Software Construction LAB\temp sc 10-12\lab 11\CoffeeShop\Client\obj\Debug\net9.0-windows\Client.csproj.CoreCompileInputs.cache
+D:\BU Folder\Computer Tasks\Software Construction LAB\temp sc 10-12\lab 11\CoffeeShop\Client\obj\Debug\net9.0-windows\Client.dll
+D:\BU Folder\Computer Tasks\Software Construction LAB\temp sc 10-12\lab 11\CoffeeShop\Client\obj\Debug\net9.0-windows\refint\Client.dll
+D:\BU Folder\Computer Tasks\Software Construction LAB\temp sc 10-12\lab 11\CoffeeShop\Client\obj\Debug\net9.0-windows\Client.pdb
+D:\BU Folder\Computer Tasks\Software Construction LAB\temp sc 10-12\lab 11\CoffeeShop\Client\obj\Debug\net9.0-windows\Client.genruntimeconfig.cache
+D:\BU Folder\Computer Tasks\Software Construction LAB\temp sc 10-12\lab 11\CoffeeShop\Client\obj\Debug\net9.0-windows\ref\Client.dll
